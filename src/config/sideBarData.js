@@ -52,10 +52,11 @@ export const sideBarData = [
         {label: "JavaScript", link: "/docs/getting-started/javascript-sdk"},
         {label: "Python", link: "/docs/getting-started/python-sdk"},
         {label: ".NET", link: "/docs/getting-started/dotnet-sdk"},
-        {label: "Lambda for Python", link: "/docs/getting-started/lambda"},
+        {label: "Lambda", link: "/docs/getting-started/lambda"},
         {label: "Prometheus (AMP)", link: "/docs/getting-started/prometheus-remote-write-exporter"},
         {label: "Prometheus Configurations", link: "/docs/getting-started/advanced-prometheus-remote-write-configurations"},
         {label: "CloudWatch Metrics", link: "/docs/getting-started/cloudwatch-metrics"},
+        {label: "CloudWatch Container Insights", link: "/docs/getting-started/container-insights"},
         {label: "X-Ray", link: "/docs/getting-started/x-ray"},
       ],
       link: "/docs/null"
@@ -92,6 +93,9 @@ export const sideBarData = [
         {label: "File Exporter", link: "/docs/components/misc-exporters#file-exporter"},
         {label: "ECS Container Metrics Receiver", link: "/docs/components/ecs-metrics-receiver"},
         {label: "X-Ray Receiver", link: "/docs/components/x-ray-receiver"},
+        {label: "StatsD Receiver", link: "/docs/components/statsd-receiver"},
+        {label: "Jaeger Receiver", link: "/docs/components/jaeger-zipkin-receiver#jaeger-receiver"},
+        {label: "Zipkin Receiver", link: "/docs/components/jaeger-zipkin-receiver#zipkin-receiver"},
       ],
       link: "/docs/null"
     }
@@ -105,6 +109,7 @@ export const sideBarData = [
         {label: "Dynatrace", link: "/docs/partners/dynatrace"},
         {label: "New Relic", link: "/docs/partners/new-relic"},
         {label: "Splunk", link: "/docs/partners/splunk"},
+        {label: "Logz.io", link: "/docs/partners/logzio"},
      ],
      link: "/docs/null"
    }
